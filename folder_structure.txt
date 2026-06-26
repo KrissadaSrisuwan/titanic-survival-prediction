@@ -1,0 +1,57 @@
+project-name/
+│
+├── README.md
+├── requirements.txt
+├── pyproject.toml
+├── .gitignore
+│
+├── data/
+│   ├── raw/
+│   ├── processed/
+│   └── external/
+│
+├── notebooks/
+│   ├── 01_eda_and_cleaning.ipynb
+│   ├── 02_feature_engineering.ipynb
+│   ├── 03_modeling.ipynb
+│   └── 04_experiments.ipynb
+│
+├── src/
+│   ├── __init__.py
+│   │
+│   ├── data/
+│   │   ├── load_data.py
+│   │   ├── clean_data.py
+│   │
+│   ├── features/
+│   │   ├── build_features.py
+│   │
+│   ├── models/
+│   │   ├── train.py
+│   │   ├── predict.py
+│   │   ├── evaluate.py
+│   │
+│   ├── pipelines/
+│   │   ├── training_pipeline.py
+│   │   ├── inference_pipeline.py
+│   │
+│   └── utils/
+│       ├── config.py
+│       ├── logger.py
+│
+├── configs/
+│   ├── config.yaml
+│
+├── models/
+│   ├── model.pkl
+│
+├── outputs/
+│   ├── figures/
+│   ├── metrics/
+│
+├── tests/
+│   ├── test_data.py
+│   ├── test_model.py
+│
+└── deployment/
+    ├── app.py   (FastAPI / Flask)
